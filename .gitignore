@@ -1,0 +1,5 @@
+.cache/
+figures/
+__pycache__/
+*.pt
+*.npz
